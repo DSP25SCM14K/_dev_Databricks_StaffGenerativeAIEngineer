@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio focused on staff-level generative AI engineering, Mosaic AI, LangGraph, RAG, MCP, DBRX, Delta Lake, Unity Catalog, Vector Search, MLflow model serving, tracing, and LLM evaluation."
+    />
+    <title>Dev Kumar | Staff Generative AI Engineering Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-backdrop" aria-hidden="true"></div>
+    <div class="signal-field" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links" aria-label="Primary navigation">
+          <a href="#systems">Systems</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </div>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Mosaic AI / LangGraph / RAG / MCP / MLflow / Vector Search</p>
+            <h1>
+              I build production GenAI systems that stay
+              <span id="dynamicText" class="dynamic-text">grounded.</span>
+            </h1>
+            <p class="hero-lede">
+              Staff-level Generative AI Engineer with 8+ years shipping scalable LLM-powered applications, full-stack AI
+              systems, cloud-native APIs, RAG pipelines, multi-agent orchestration, and observability across Azure, AWS,
+              and GCP. I care about the hard parts that make AI useful after the demo: governed data, retrieval quality,
+              tool safety, latency, evaluation, traces, and feedback loops that make every release easier to trust.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <aside class="ai-visual reveal" aria-label="Animated GenAI data plane visual">
+            <canvas id="agentCanvas" width="760" height="560"></canvas>
+            <div class="visual-glass">
+              <span>live system image</span>
+              <strong>data -> retrieval -> agents -> eval -> serving</strong>
+            </div>
+            <div class="visual-metric metric-one">
+              <span>p95 latency</span>
+              <strong>-60%+</strong>
+            </div>
+            <div class="visual-metric metric-two">
+              <span>model incidents</span>
+              <strong>-70%</strong>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Impact highlights">
+        <div class="metric">
+          <strong>1K+</strong>
+          <span>daily agent invocations</span>
+        </div>
+        <div class="metric">
+          <strong>99.9%</strong>
+          <span>agent uptime delivered</span>
+        </div>
+        <div class="metric">
+          <strong>35%</strong>
+          <span>answer correctness lift</span>
+        </div>
+        <div class="metric">
+          <strong>4</strong>
+          <span>teams enabled by platform standards</span>
+        </div>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">GenAI lifecycle craft</p>
+            <h2>From governed data to retrieved context, agent tools, model serving, and measured quality.</h2>
+            <p>
+              The work I keep choosing is the disciplined path from raw enterprise data to reliable AI behavior:
+              curate with lineage, govern access, index retrieval, constrain tools, trace every reasoning path, evaluate
+              groundedness, and ship the next version without hiding the failure modes.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal">
+            <svg class="genai-diagram" viewBox="0 0 1200 650" role="img" aria-labelledby="diagramTitle diagramDesc">
+              <title id="diagramTitle">Production generative AI lifecycle on a lakehouse platform</title>
+              <desc id="diagramDesc">
+                Diagram showing Delta Live Tables ingestion, Unity Catalog governance, PySpark chunking, Vector Search,
+                DBRX generation, LangGraph agents, MCP tools, MLflow tracing, agent evaluation, and model serving.
+              </desc>
+              <defs>
+                <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#30d8c4" />
+                  <stop offset="38%" stop-color="#f6c85f" />
+                  <stop offset="72%" stop-color="#83a8ff" />
+                  <stop offset="100%" stop-color="#ff7b92" />
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="3" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="flow-line main" d="M202 202 C300 92, 456 100, 536 194 S708 316, 818 206 S1010 112, 1100 218" />
+              <path class="flow-line alt" d="M1070 330 C958 462, 730 492, 578 430 S342 344, 204 424" />
+              <path class="connector teal" d="M452 270 C412 330, 356 362, 290 394" />
+              <path class="connector blue" d="M692 292 C674 354, 642 392, 596 424" />
+              <path class="connector pink" d="M918 330 C954 362, 992 396, 1030 440" />
+
+              <g class="node cyan" transform="translate(44 144)">
+                <rect width="190" height="132" rx="8" />
+                <text x="95" y="48" text-anchor="middle">Lakehouse data</text>
+                <text x="95" y="82" text-anchor="middle">Delta | DLT</text>
+                <text x="95" y="110" text-anchor="middle">PySpark</text>
+              </g>
+
+              <g class="node yellow" transform="translate(360 112)">
+                <rect width="218" height="152" rx="8" />
+                <text x="109" y="52" text-anchor="middle">Govern context</text>
+                <text x="109" y="86" text-anchor="middle">Unity Catalog</text>
+                <text x="109" y="116" text-anchor="middle">metadata filters</text>
+              </g>
+
+              <g class="node green" transform="translate(650 158)">
+                <rect width="226" height="150" rx="8" />
+                <text x="113" y="50" text-anchor="middle">Retrieve</text>
+                <text x="113" y="84" text-anchor="middle">Vector Search</text>
+                <text x="113" y="114" text-anchor="middle">top-k chunks</text>
+              </g>
+
+              <g class="node pink" transform="translate(972 158)">
+                <rect width="184" height="150" rx="8" />
+                <text x="92" y="48" text-anchor="middle">Generate</text>
+                <text x="92" y="82" text-anchor="middle">DBRX | LLM</text>
+                <text x="92" y="112" text-anchor="middle">grounded answer</text>
+              </g>
+
+              <g class="node teal" transform="translate(142 390)">
+                <rect width="250" height="130" rx="8" />
+                <text x="125" y="46" text-anchor="middle">Agent layer</text>
+                <text x="125" y="80" text-anchor="middle">LangGraph | MCP</text>
+                <text x="125" y="108" text-anchor="middle">tools | routing</text>
+              </g>
+
+              <g class="node blue" transform="translate(492 420)">
+                <rect width="236" height="126" rx="8" />
+                <text x="118" y="46" text-anchor="middle">Evaluate</text>
+                <text x="118" y="80" text-anchor="middle">MLflow | traces</text>
+                <text x="118" y="106" text-anchor="middle">grounding tests</text>
+              </g>
+
+              <g class="node violet" transform="translate(828 408)">
+                <rect width="276" height="132" rx="8" />
+                <text x="138" y="48" text-anchor="middle">Serve and monitor</text>
+                <text x="138" y="82" text-anchor="middle">Model Serving</text>
+                <text x="138" y="110" text-anchor="middle">OpenTelemetry | cost</text>
+              </g>
+
+              <g class="note" transform="translate(430 564)">
+                <rect width="520" height="66" rx="8" />
+                <text class="note-title" x="24" y="28">WORK I KEEP CHOOSING</text>
+                <text class="note-body" x="24" y="50">make agent behavior measurable before making it more autonomous</text>
+              </g>
+            </svg>
+            <div class="mobile-flow" aria-label="Production GenAI lifecycle">
+              <div class="mobile-node cyan">
+                <strong>Lakehouse data</strong>
+                <span>Delta | DLT | PySpark</span>
+              </div>
+              <div class="mobile-node yellow">
+                <strong>Govern context</strong>
+                <span>Unity Catalog | metadata filters</span>
+              </div>
+              <div class="mobile-node green">
+                <strong>Retrieve and generate</strong>
+                <span>Vector Search | DBRX | grounded answer</span>
+              </div>
+              <div class="mobile-node blue">
+                <strong>Agent and evaluate</strong>
+                <span>LangGraph | MCP | MLflow | traces</span>
+              </div>
+              <div class="mobile-node pink">
+                <strong>Serve and monitor</strong>
+                <span>Model Serving | OpenTelemetry | cost</span>
+              </div>
+              <div class="mobile-note">
+                <span>WORK I KEEP CHOOSING</span>
+                <strong>make agent behavior measurable before making it more autonomous</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="principles-grid">
+            <article class="principle-card reveal">
+              <span>01</span>
+              <h3>Measure before autonomy</h3>
+              <p>Trace prompts, tools, retrieval, costs, and latency before expanding agent freedom.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>02</span>
+              <h3>Ground every answer</h3>
+              <p>Keep provenance, metadata filters, and source comparisons close to the generation path.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>03</span>
+              <h3>Ship the eval loop</h3>
+              <p>Use MLflow-style versioning, traces, review feedback, and regression harnesses as product infrastructure.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section">
+        <div class="section-inner split-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Technical range</p>
+            <h2>GenAI platforms, data systems, full-stack APIs, cloud-native delivery, and observability.</h2>
+          </div>
+          <div class="skill-groups reveal">
+            <div>
+              <h3>Generative AI</h3>
+              <p>LangChain, LangGraph, MCP, multi-agent orchestration, RAG, tool-use, function calling, prompt engineering, context engineering</p>
+            </div>
+            <div>
+              <h3>Lakehouse and ML</h3>
+              <p>Databricks Mosaic AI, DBRX, Delta Lake, Delta Live Tables, Unity Catalog, Vector Search, PySpark, MLflow, Lakehouse Architecture</p>
+            </div>
+            <div>
+              <h3>Backend and cloud</h3>
+              <p>Python, FastAPI, TypeScript, Node.js, React, Java, Spring Boot, Go, C++, SQL, REST, GraphQL, PostgreSQL, MongoDB, Cosmos DB</p>
+            </div>
+            <div>
+              <h3>Delivery and ops</h3>
+              <p>Azure, AWS, GCP, Docker, Kubernetes, Terraform, Bicep, GitHub Actions, Azure DevOps, OpenTelemetry, Prometheus, Grafana</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2>Production agents, governed RAG, vector retrieval, LLM observability, and platform standards.</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Mar 2025 - Present</span>
+                <h3>Sprouts AI | Software Engineer (Generative AI / Platform) | Chicago, IL</h3>
+              </div>
+              <ul>
+                <li>Architected and shipped a production multi-agent GenAI platform on Python (FastAPI) using LangGraph hierarchical delegation - coordinator orchestrating job-analysis, candidate-ranking, scheduling, and ATS-action specialists with OpenAI Responses API, tool-use, and context engineering - sustaining 1K+ daily agent invocations at 99.9% uptime and sub-800ms p95 latency.</li>
+                <li>Designed a production RAG pipeline on Databricks Mosaic AI - Delta Live Tables ingestion, Unity Catalog governance, PySpark chunking with metadata filters and overlap, embedding generation, and Vector Search indexing - with DBRX as the grounded low-temperature generation layer over top-k retrieved chunks, lifting answer correctness 35% and reducing hallucinations on enterprise Q&amp;A.</li>
+                <li>Drove LLM observability and reliability across the platform - MLflow-tracked prompt versions and retrieval strategies, OpenTelemetry distributed tracing, structured token/cost/latency metrics, and grounding-vs-source evaluation harnesses - reducing model regression incidents 70% and improving deployment confidence for 4 engineering teams shipping agentic features.</li>
+                <li>Led architectural decisions on AI tooling and platform integrations - designed an MCP server exposing 12+ recruiting tools over JSON-RPC, codified deployment standards via Bicep IaC across dev/staging/prod, and mentored 5 engineers on agentic patterns and production GenAI delivery.</li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <h3>Resilience Inc | Software Engineer (AI Platform / Backend) | Chicago, IL</h3>
+              </div>
+              <ul>
+                <li>Built scalable Python and Node.js backends powering AI-augmented learning workflows on Azure Container Apps and Functions with CI/CD promotion, feature flags, and Redis-backed vector caching - sustaining 500K+ monthly requests with p99 latency cut from 380ms to 110ms (~71%).</li>
+                <li>Designed embedding-based recommendation and ranking ML workflows over learner-engagement signals - feature engineering, vector similarity search, and grounded LLM generation - increasing content relevance click-through 28% and engagement time per session 22%.</li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <h3>Tata Steel | Software Engineer (Cloud Platform / Backend)</h3>
+              </div>
+              <ul>
+                <li>Architected and operated microservices in Java, Python, and Go on Kubernetes across hybrid cloud - applying cloud-native scalability and performance optimization patterns to deliver 99.99% uptime and 40% faster API response times for 40K+ internal users on production-critical systems.</li>
+                <li>Led a 12-engineer team through the full SDLC - architectural reviews, code review standards, observability roll-out, and incident response process - cutting production incidents 50% and shipping platform features that accelerated downstream team velocity.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Project proof</p>
+            <h2>Agentic RAG, trading insights, streaming systems, low-level systems, and research.</h2>
+            <p>Demo and source-code links are separated wherever a live demo exists.</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card featured reveal">
+              <h3>AskMyStore</h3>
+              <p>Agentic RAG system with document ingestion, embedding pipelines, semantic retrieval, and grounded LLM Q&amp;A over product catalogs.</p>
+              <div class="tags">Python | FastAPI | LangChain | RAG</div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card featured reveal">
+              <h3>TradeSentinel</h3>
+              <p>Full-stack agentic AI trading insights platform combining real-time market data, LLM-driven analysis, tool-calling, and streaming UI.</p>
+              <div class="tags">Next.js | TypeScript | LLM Agents | Market Data</div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>LangChain Chat with Search</h3>
+              <p>Conversational search assistant combining tool use, retrieval, and response synthesis for practical information workflows.</p>
+              <div class="tags">LangChain | Search | Agents</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Real-time Stock Market Analysis Pipeline</h3>
+              <p>Streaming analytics pipeline for ingestion, transformation, monitoring, and signal-ready market data products.</p>
+              <div class="tags">Streaming | Data | Cloud</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>Low-latency multicast feed handler exploring packet parsing, gap recovery, order books, and performance-sensitive backend design.</p>
+              <div class="tags">C++ | Market Data | Networking</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>STRANGERS</h3>
+              <p>Full social platform with authentication, posts, likes, comments, anonymous chat, and follow graph.</p>
+              <div class="tags">MERN | Social | Auth</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>EXPERIMENTAL OPERATING SYSTEM</h3>
+              <p>Operating-system learning project covering process, memory, and systems-level fundamentals.</p>
+              <div class="tags">OS | Systems | C</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Character Device Driver</h3>
+              <p>Linux driver project focused on kernel interfaces, device files, and careful low-level programming practice.</p>
+              <div class="tags">Linux | Kernel | C</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>16-Bit RISC Processor</h3>
+              <p>Hardware lab project implementing a compact RISC processor design and validating computer architecture concepts.</p>
+              <div class="tags">Architecture | Hardware | RISC</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Pitch Perfect</h3>
+              <p>iOS audio-recording app in Swift using modern UI patterns and device-first interaction design.</p>
+              <div class="tags">Swift | iOS | Audio</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>IEEE Movie Recommendation Study</h3>
+              <p>Published comparative study of recommendation systems, directly relevant to ranking, feature engineering, and embedding-based retrieval.</p>
+              <div class="tags">Recommendation | Research | ML</div>
+              <div class="project-links">
+                <a class="project-link paper" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+                <a class="project-link source" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source Code</a>
+                <a class="project-link certificate" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-inner research-card reveal">
+          <div>
+            <p class="eyebrow">Publication</p>
+            <h2>A Comparative Study of Movie Recommendation Systems</h2>
+            <p>
+              IEEE-published research comparing collaborative, content-based, and hybrid models with feature engineering
+              and improved error functions. The same habit shows up in GenAI systems: evaluate alternatives, measure
+              quality, and keep ranking behavior explainable.
+            </p>
+          </div>
+          <div class="project-links">
+            <a class="project-link paper" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            <a class="project-link source" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source Code</a>
+            <a class="project-link certificate" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner footer-inner">
+        <span>Dev Kumar</span>
+        <div>
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
